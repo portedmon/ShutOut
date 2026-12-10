@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ShutOut</string>
+    <string name="accessibility_service_description">YouTubeショート、Instagram（リール／ストーリー／写真投稿）、Xのタイムライン、Google Discoverなど、指定したフィード画面だけを検知して自動的に戻し、1日猶予のロック解除ルールを守るために画面構造をローカルで判定します。外部へのデータ送信は一切行いません。</string>
+    <string name="accessibility_service_label">ShutOut コンテンツ遮断ガード</string>
+    <string name="nav_shields">シールド</string>
+    <string name="nav_logs">記録</string>
+    <string name="nav_settings">設定・テスト</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "ShutOut",
+  "description": "YouTubeショート・Instagramリール/ストーリー/写真・XのTL・Google Discoverを個別にブロックし、解除には最低1日の猶予と再発リセットを備えたフォーカス保護アプリ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

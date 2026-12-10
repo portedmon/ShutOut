@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ShutOut</string>
+    <string name="accessibility_service_description">YouTube 쇼츠, Instagram(릴스/스토리/사진 게시물), X 전체, Google Discover 등 지정한 피드 화면만 감지해 자동으로 되돌리고 1일 유예 잠금 해제 규칙을 지키기 위해 화면 구조를 기기 내부에서만 판별합니다. 외부로 데이터를 전송하지 않습니다.</string>
+    <string name="accessibility_service_label">ShutOut 콘텐츠 차단 가드</string>
+    <string name="nav_shields">실드</string>
+    <string name="nav_logs">기록</string>
+    <string name="nav_settings">설정・테스트</string>
+</resources>
