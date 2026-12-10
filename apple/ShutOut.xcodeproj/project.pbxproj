@@ -1,0 +1,773 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0F2F1AA412B0F088CCC19632 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7B1DD011E34F46A28EEC2797 /* Assets.xcassets */; };
+		1466FAA94B54BB8809374CAF /* icon-64.png in Resources */ = {isa = PBXBuildFile; fileRef = 894100BE09978E65CA3572F8 /* icon-64.png */; };
+		1C6735A41F031C73A0D17A17 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7B1DD011E34F46A28EEC2797 /* Assets.xcassets */; };
+		1F1FDA317ED2ECBB715F5957 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05753CCF4880B4F380F7AC0D /* SafariWebExtensionHandler.swift */; };
+		22050F49D95A4AC6B4C89BB4 /* SafariServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2187AB4FDFCF99164A78B4D7 /* SafariServices.framework */; };
+		29AEE16E03F5A63C0A197280 /* store.js in Resources */ = {isa = PBXBuildFile; fileRef = A075404AD0D2B5860A0B4391 /* store.js */; };
+		2AD2276C1B7AD022A0CB7964 /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = 012CDDCAA66E37202BF46507 /* popup.js */; };
+		2BB40E16913BFBE305C23088 /* icon-512.png in Resources */ = {isa = PBXBuildFile; fileRef = D9851626743D373CE986A4FF /* icon-512.png */; };
+		30DB926F4EA268608E3C6DC1 /* engine.js in Resources */ = {isa = PBXBuildFile; fileRef = BDFA0BA42FF7216095CBF1DB /* engine.js */; };
+		31633BCFDB03D3F0463DDEA4 /* icon-48.png in Resources */ = {isa = PBXBuildFile; fileRef = 1A4B151FF7963DE059FF55CC /* icon-48.png */; };
+		33E0118F087E39C3E391C932 /* icon-256.png in Resources */ = {isa = PBXBuildFile; fileRef = 633DCCB4BF4145EC6EDA082E /* icon-256.png */; };
+		36B62E9C1D6365D96B57A5B9 /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 0CFED8D4BF7120CE95746216 /* background.js */; };
+		37CABE168917C4A62060F000 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50819A8C2F754E17487CAA24 /* ContentView.swift */; };
+		3B0505CBCB54F0545B51161C /* ShutOutExtension-macOS.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 1E32377557F4D3ACE66618EC /* ShutOutExtension-macOS.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		4787725F5AE91555AA7E99EE /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = B2E69E522B0E94BD5AD5EBDB /* manifest.json */; };
+		4AC9E20BC8AEBBFD9D8D5841 /* icon-64.png in Resources */ = {isa = PBXBuildFile; fileRef = 894100BE09978E65CA3572F8 /* icon-64.png */; };
+		57E03ED16F3F5FA27694C6F3 /* ShutOutExtension-iOS.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = BA998CD7E80591C398215242 /* ShutOutExtension-iOS.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		59132E99F706EC5EB4FD04F1 /* store.js in Resources */ = {isa = PBXBuildFile; fileRef = A075404AD0D2B5860A0B4391 /* store.js */; };
+		6274CE37134BF2675495B1AA /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = B2E69E522B0E94BD5AD5EBDB /* manifest.json */; };
+		65D80D336A7D3C0220ECDD76 /* icon-96.png in Resources */ = {isa = PBXBuildFile; fileRef = CA55EAA2F7CF966A292074FA /* icon-96.png */; };
+		70426AEDC158EAADC0A94BEF /* ShutOutApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D6540C05768ED5CE60A5CA2 /* ShutOutApp.swift */; };
+		79A7C937AFE4EE966306E8C6 /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = 5097C446D68816FF8764DED7 /* popup.html */; };
+		7CDC5E507EB2E86F00317D04 /* icon-128.png in Resources */ = {isa = PBXBuildFile; fileRef = CDD9934D28EC561E3AB2F8AE /* icon-128.png */; };
+		8DA2E9A7DC7B45AC485D22BC /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = 7525FD06108F5675B84691F1 /* content.js */; };
+		98810C966BB6EAF7C6621F5B /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 0CFED8D4BF7120CE95746216 /* background.js */; };
+		98C493002446C32B6E413854 /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = 012CDDCAA66E37202BF46507 /* popup.js */; };
+		9925587B60B43283448A3839 /* icon-128.png in Resources */ = {isa = PBXBuildFile; fileRef = CDD9934D28EC561E3AB2F8AE /* icon-128.png */; };
+		A2933C9F0B2CB920F0B45DA1 /* targets.js in Resources */ = {isa = PBXBuildFile; fileRef = B2E0D4A3416ED445C7CB511A /* targets.js */; };
+		AC7E05348E72119B40ACA57E /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = 7525FD06108F5675B84691F1 /* content.js */; };
+		B5B81A51FD0B750ECB9938E3 /* targets.js in Resources */ = {isa = PBXBuildFile; fileRef = B2E0D4A3416ED445C7CB511A /* targets.js */; };
+		B946AFCCDF5EEF020D5BCD71 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50819A8C2F754E17487CAA24 /* ContentView.swift */; };
+		BB7CFD49CE96192421745775 /* icon-48.png in Resources */ = {isa = PBXBuildFile; fileRef = 1A4B151FF7963DE059FF55CC /* icon-48.png */; };
+		C256FE231A5E39381972F546 /* popup.css in Resources */ = {isa = PBXBuildFile; fileRef = 0E612C7CF82582444615482A /* popup.css */; };
+		C707934C311D17D304DED1EE /* icon-512.png in Resources */ = {isa = PBXBuildFile; fileRef = D9851626743D373CE986A4FF /* icon-512.png */; };
+		CD6926113B318C7F6D2F245E /* ShutOutApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D6540C05768ED5CE60A5CA2 /* ShutOutApp.swift */; };
+		DA2A5D4413557C0BC4ADFADA /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = 5097C446D68816FF8764DED7 /* popup.html */; };
+		EB97B96F5D1EB35E5839C15F /* icon-256.png in Resources */ = {isa = PBXBuildFile; fileRef = 633DCCB4BF4145EC6EDA082E /* icon-256.png */; };
+		F03C517EBD4DD0AC75D2D01E /* popup.css in Resources */ = {isa = PBXBuildFile; fileRef = 0E612C7CF82582444615482A /* popup.css */; };
+		F0A16A153685085D7C651258 /* icon-96.png in Resources */ = {isa = PBXBuildFile; fileRef = CA55EAA2F7CF966A292074FA /* icon-96.png */; };
+		F14A04273022EDE1E7CFF6E1 /* engine.js in Resources */ = {isa = PBXBuildFile; fileRef = BDFA0BA42FF7216095CBF1DB /* engine.js */; };
+		FE153C19DF3DFD45DA3705AA /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05753CCF4880B4F380F7AC0D /* SafariWebExtensionHandler.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		66E463D286417616D3CE1DE3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5C4D7E24826C944DA9AF41AB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0120D3F8008106C2D4E83907;
+			remoteInfo = "ShutOutExtension-iOS";
+		};
+		A21722C8335103C208EA7870 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5C4D7E24826C944DA9AF41AB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 338B1EE8C5D62102BBEC3262;
+			remoteInfo = "ShutOutExtension-macOS";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		AAE3F076125290EF770EDCD1 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				57E03ED16F3F5FA27694C6F3 /* ShutOutExtension-iOS.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C47FECDD18696E5F5C8B8043 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				3B0505CBCB54F0545B51161C /* ShutOutExtension-macOS.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		012CDDCAA66E37202BF46507 /* popup.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = popup.js; sourceTree = "<group>"; };
+		05753CCF4880B4F380F7AC0D /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		0CFED8D4BF7120CE95746216 /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = background.js; sourceTree = "<group>"; };
+		0E612C7CF82582444615482A /* popup.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = popup.css; sourceTree = "<group>"; };
+		1A4B151FF7963DE059FF55CC /* icon-48.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon-48.png"; sourceTree = "<group>"; };
+		1D6540C05768ED5CE60A5CA2 /* ShutOutApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShutOutApp.swift; sourceTree = "<group>"; };
+		1E32377557F4D3ACE66618EC /* ShutOutExtension-macOS.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "ShutOutExtension-macOS.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		2187AB4FDFCF99164A78B4D7 /* SafariServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SafariServices.framework; path = System/Library/Frameworks/SafariServices.framework; sourceTree = SDKROOT; };
+		50819A8C2F754E17487CAA24 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		5097C446D68816FF8764DED7 /* popup.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = popup.html; sourceTree = "<group>"; };
+		633DCCB4BF4145EC6EDA082E /* icon-256.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon-256.png"; sourceTree = "<group>"; };
+		7525FD06108F5675B84691F1 /* content.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = content.js; sourceTree = "<group>"; };
+		7B1DD011E34F46A28EEC2797 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		894100BE09978E65CA3572F8 /* icon-64.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon-64.png"; sourceTree = "<group>"; };
+		970F4FE3AE104BE229B87ECB /* ShutOut-macOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ShutOut-macOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A075404AD0D2B5860A0B4391 /* store.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = store.js; sourceTree = "<group>"; };
+		B2E0D4A3416ED445C7CB511A /* targets.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = targets.js; sourceTree = "<group>"; };
+		B2E69E522B0E94BD5AD5EBDB /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = manifest.json; sourceTree = "<group>"; };
+		BA998CD7E80591C398215242 /* ShutOutExtension-iOS.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = "ShutOutExtension-iOS.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BDFA0BA42FF7216095CBF1DB /* engine.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = engine.js; sourceTree = "<group>"; };
+		CA55EAA2F7CF966A292074FA /* icon-96.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon-96.png"; sourceTree = "<group>"; };
+		CDD9934D28EC561E3AB2F8AE /* icon-128.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon-128.png"; sourceTree = "<group>"; };
+		D320A6D84F891206EBF13970 /* ShutOut-iOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "ShutOut-iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D9851626743D373CE986A4FF /* icon-512.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon-512.png"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4E715B3C909BE07E913EEFFC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22050F49D95A4AC6B4C89BB4 /* SafariServices.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		48B36A94FB0A409F2BF093B1 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				2187AB4FDFCF99164A78B4D7 /* SafariServices.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		56499A8529B91C4D2C18828B /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				58045FB3D8E5FC2BE5401DE8 /* App */,
+				EE60D34C93F82E3D2F171C5F /* Extension */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		58045FB3D8E5FC2BE5401DE8 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				7B1DD011E34F46A28EEC2797 /* Assets.xcassets */,
+				50819A8C2F754E17487CAA24 /* ContentView.swift */,
+				1D6540C05768ED5CE60A5CA2 /* ShutOutApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		6132374873C08ED197FF3B42 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D320A6D84F891206EBF13970 /* ShutOut-iOS.app */,
+				970F4FE3AE104BE229B87ECB /* ShutOut-macOS.app */,
+				BA998CD7E80591C398215242 /* ShutOutExtension-iOS.appex */,
+				1E32377557F4D3ACE66618EC /* ShutOutExtension-macOS.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8FF445110B2957EF9CC49D73 = {
+			isa = PBXGroup;
+			children = (
+				56499A8529B91C4D2C18828B /* Shared */,
+				48B36A94FB0A409F2BF093B1 /* Frameworks */,
+				6132374873C08ED197FF3B42 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D0F24C6C455994E89BDEBE03 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0CFED8D4BF7120CE95746216 /* background.js */,
+				7525FD06108F5675B84691F1 /* content.js */,
+				BDFA0BA42FF7216095CBF1DB /* engine.js */,
+				1A4B151FF7963DE059FF55CC /* icon-48.png */,
+				894100BE09978E65CA3572F8 /* icon-64.png */,
+				CA55EAA2F7CF966A292074FA /* icon-96.png */,
+				CDD9934D28EC561E3AB2F8AE /* icon-128.png */,
+				633DCCB4BF4145EC6EDA082E /* icon-256.png */,
+				D9851626743D373CE986A4FF /* icon-512.png */,
+				B2E69E522B0E94BD5AD5EBDB /* manifest.json */,
+				0E612C7CF82582444615482A /* popup.css */,
+				5097C446D68816FF8764DED7 /* popup.html */,
+				012CDDCAA66E37202BF46507 /* popup.js */,
+				A075404AD0D2B5860A0B4391 /* store.js */,
+				B2E0D4A3416ED445C7CB511A /* targets.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		EE60D34C93F82E3D2F171C5F /* Extension */ = {
+			isa = PBXGroup;
+			children = (
+				05753CCF4880B4F380F7AC0D /* SafariWebExtensionHandler.swift */,
+				D0F24C6C455994E89BDEBE03 /* Resources */,
+			);
+			path = Extension;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0120D3F8008106C2D4E83907 /* ShutOutExtension-iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 77D918647E67ACFB62984E47 /* Build configuration list for PBXNativeTarget "ShutOutExtension-iOS" */;
+			buildPhases = (
+				B9348E2FE961FCAA16F5BB80 /* Sources */,
+				95D1A04B72E1023C40A85537 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "ShutOutExtension-iOS";
+			packageProductDependencies = (
+			);
+			productName = "ShutOutExtension-iOS";
+			productReference = BA998CD7E80591C398215242 /* ShutOutExtension-iOS.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		338B1EE8C5D62102BBEC3262 /* ShutOutExtension-macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2AAD754A8CAF620B28C5042C /* Build configuration list for PBXNativeTarget "ShutOutExtension-macOS" */;
+			buildPhases = (
+				BF8873AABC3D2D7BE9E1724C /* Sources */,
+				4656E3E8985787110D811A39 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "ShutOutExtension-macOS";
+			packageProductDependencies = (
+			);
+			productName = "ShutOutExtension-macOS";
+			productReference = 1E32377557F4D3ACE66618EC /* ShutOutExtension-macOS.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		ECA33683E327488FBE406CFF /* ShutOut-macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8FA0F06DF42289E4DD9A7B2D /* Build configuration list for PBXNativeTarget "ShutOut-macOS" */;
+			buildPhases = (
+				FD8B6C6518356FBE514735F3 /* Sources */,
+				F06DC181481A4F96ED2F72EB /* Resources */,
+				4E715B3C909BE07E913EEFFC /* Frameworks */,
+				C47FECDD18696E5F5C8B8043 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C40857D91B9087BBBEC28106 /* PBXTargetDependency */,
+			);
+			name = "ShutOut-macOS";
+			packageProductDependencies = (
+			);
+			productName = "ShutOut-macOS";
+			productReference = 970F4FE3AE104BE229B87ECB /* ShutOut-macOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FE24E6C99CD1F129125C1CC5 /* ShutOut-iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DCAE9074C52CE077CC5D178A /* Build configuration list for PBXNativeTarget "ShutOut-iOS" */;
+			buildPhases = (
+				C4085754ABEDF59077D055F1 /* Sources */,
+				DE0B57E5CC034BBB9518879F /* Resources */,
+				AAE3F076125290EF770EDCD1 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D3DAC00377BE3740701BA878 /* PBXTargetDependency */,
+			);
+			name = "ShutOut-iOS";
+			packageProductDependencies = (
+			);
+			productName = "ShutOut-iOS";
+			productReference = D320A6D84F891206EBF13970 /* ShutOut-iOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5C4D7E24826C944DA9AF41AB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					0120D3F8008106C2D4E83907 = {
+						ProvisioningStyle = Automatic;
+					};
+					338B1EE8C5D62102BBEC3262 = {
+						ProvisioningStyle = Automatic;
+					};
+					ECA33683E327488FBE406CFF = {
+						ProvisioningStyle = Automatic;
+					};
+					FE24E6C99CD1F129125C1CC5 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D96AA510E0B6972E67BD0B98 /* Build configuration list for PBXProject "ShutOut" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 8FF445110B2957EF9CC49D73;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6132374873C08ED197FF3B42 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FE24E6C99CD1F129125C1CC5 /* ShutOut-iOS */,
+				0120D3F8008106C2D4E83907 /* ShutOutExtension-iOS */,
+				ECA33683E327488FBE406CFF /* ShutOut-macOS */,
+				338B1EE8C5D62102BBEC3262 /* ShutOutExtension-macOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4656E3E8985787110D811A39 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				98810C966BB6EAF7C6621F5B /* background.js in Resources */,
+				AC7E05348E72119B40ACA57E /* content.js in Resources */,
+				F14A04273022EDE1E7CFF6E1 /* engine.js in Resources */,
+				7CDC5E507EB2E86F00317D04 /* icon-128.png in Resources */,
+				33E0118F087E39C3E391C932 /* icon-256.png in Resources */,
+				BB7CFD49CE96192421745775 /* icon-48.png in Resources */,
+				C707934C311D17D304DED1EE /* icon-512.png in Resources */,
+				4AC9E20BC8AEBBFD9D8D5841 /* icon-64.png in Resources */,
+				65D80D336A7D3C0220ECDD76 /* icon-96.png in Resources */,
+				4787725F5AE91555AA7E99EE /* manifest.json in Resources */,
+				F03C517EBD4DD0AC75D2D01E /* popup.css in Resources */,
+				DA2A5D4413557C0BC4ADFADA /* popup.html in Resources */,
+				98C493002446C32B6E413854 /* popup.js in Resources */,
+				59132E99F706EC5EB4FD04F1 /* store.js in Resources */,
+				B5B81A51FD0B750ECB9938E3 /* targets.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		95D1A04B72E1023C40A85537 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				36B62E9C1D6365D96B57A5B9 /* background.js in Resources */,
+				8DA2E9A7DC7B45AC485D22BC /* content.js in Resources */,
+				30DB926F4EA268608E3C6DC1 /* engine.js in Resources */,
+				9925587B60B43283448A3839 /* icon-128.png in Resources */,
+				EB97B96F5D1EB35E5839C15F /* icon-256.png in Resources */,
+				31633BCFDB03D3F0463DDEA4 /* icon-48.png in Resources */,
+				2BB40E16913BFBE305C23088 /* icon-512.png in Resources */,
+				1466FAA94B54BB8809374CAF /* icon-64.png in Resources */,
+				F0A16A153685085D7C651258 /* icon-96.png in Resources */,
+				6274CE37134BF2675495B1AA /* manifest.json in Resources */,
+				C256FE231A5E39381972F546 /* popup.css in Resources */,
+				79A7C937AFE4EE966306E8C6 /* popup.html in Resources */,
+				2AD2276C1B7AD022A0CB7964 /* popup.js in Resources */,
+				29AEE16E03F5A63C0A197280 /* store.js in Resources */,
+				A2933C9F0B2CB920F0B45DA1 /* targets.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE0B57E5CC034BBB9518879F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0F2F1AA412B0F088CCC19632 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F06DC181481A4F96ED2F72EB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C6735A41F031C73A0D17A17 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B9348E2FE961FCAA16F5BB80 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1F1FDA317ED2ECBB715F5957 /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BF8873AABC3D2D7BE9E1724C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE153C19DF3DFD45DA3705AA /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4085754ABEDF59077D055F1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				37CABE168917C4A62060F000 /* ContentView.swift in Sources */,
+				70426AEDC158EAADC0A94BEF /* ShutOutApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FD8B6C6518356FBE514735F3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B946AFCCDF5EEF020D5BCD71 /* ContentView.swift in Sources */,
+				CD6926113B318C7F6D2F245E /* ShutOutApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C40857D91B9087BBBEC28106 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 338B1EE8C5D62102BBEC3262 /* ShutOutExtension-macOS */;
+			targetProxy = A21722C8335103C208EA7870 /* PBXContainerItemProxy */;
+		};
+		D3DAC00377BE3740701BA878 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0120D3F8008106C2D4E83907 /* ShutOutExtension-iOS */;
+			targetProxy = 66E463D286417616D3CE1DE3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0F37E9A1B2859ADCA8B3B926 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "Generated/macOS-Extension.entitlements";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = "Generated/macOS-Extension-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_ID_PREFIX).Extension";
+				PRODUCT_NAME = "ShutOut Extension";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		1A5A01A01E0166F20EC8190E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				BUNDLE_ID_PREFIX = com.example.shutout;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		28DAD4DC728CB86887B24B1D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Generated/iOS-App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_ID_PREFIX)";
+				PRODUCT_NAME = ShutOut;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		669DC218C18A8C679D01CAE5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = "Generated/iOS-Extension-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_ID_PREFIX).Extension";
+				PRODUCT_NAME = "ShutOut Extension";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		746E928E26CA64CDB5D0F400 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "Generated/macOS-Extension.entitlements";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = "Generated/macOS-Extension-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_ID_PREFIX).Extension";
+				PRODUCT_NAME = "ShutOut Extension";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		7ABF7AD01B3DA9A860D7393F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Generated/macOS-App.entitlements";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = "Generated/macOS-App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_ID_PREFIX)";
+				PRODUCT_NAME = ShutOut;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		A07F180A5153452664A90631 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = "Generated/iOS-Extension-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_ID_PREFIX).Extension";
+				PRODUCT_NAME = "ShutOut Extension";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B87BCDC8C4E24D1C7E37E949 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Generated/iOS-App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_ID_PREFIX)";
+				PRODUCT_NAME = ShutOut;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D0C398497C639EEE03983E63 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				BUNDLE_ID_PREFIX = com.example.shutout;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D424E344590FF604CE626674 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Generated/macOS-App.entitlements";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = "Generated/macOS-App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_ID_PREFIX)";
+				PRODUCT_NAME = ShutOut;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2AAD754A8CAF620B28C5042C /* Build configuration list for PBXNativeTarget "ShutOutExtension-macOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				746E928E26CA64CDB5D0F400 /* Debug */,
+				0F37E9A1B2859ADCA8B3B926 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		77D918647E67ACFB62984E47 /* Build configuration list for PBXNativeTarget "ShutOutExtension-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				669DC218C18A8C679D01CAE5 /* Debug */,
+				A07F180A5153452664A90631 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8FA0F06DF42289E4DD9A7B2D /* Build configuration list for PBXNativeTarget "ShutOut-macOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7ABF7AD01B3DA9A860D7393F /* Debug */,
+				D424E344590FF604CE626674 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D96AA510E0B6972E67BD0B98 /* Build configuration list for PBXProject "ShutOut" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A5A01A01E0166F20EC8190E /* Debug */,
+				D0C398497C639EEE03983E63 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DCAE9074C52CE077CC5D178A /* Build configuration list for PBXNativeTarget "ShutOut-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				28DAD4DC728CB86887B24B1D /* Debug */,
+				B87BCDC8C4E24D1C7E37E949 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5C4D7E24826C944DA9AF41AB /* Project object */;
+}

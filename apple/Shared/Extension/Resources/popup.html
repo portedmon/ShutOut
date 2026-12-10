@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShutOut</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="brand">ShutOut</div>
+    <nav>
+      <button type="button" class="tab is-on" data-view="shields">Shields</button>
+      <button type="button" class="tab" data-view="logs">Log</button>
+      <button type="button" class="tab" data-view="settings">Settings</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="view-shields" class="view">
+      <p class="hint">Tighter limits apply right away. Looser limits (or OFF) wait at least a day, and opening the blocked thing during the wait resets the request.</p>
+      <div id="shields"></div>
+    </section>
+
+    <section id="view-logs" class="view" hidden>
+      <ol id="logs"></ol>
+      <p id="logs-empty" class="hint" hidden>Nothing logged yet.</p>
+    </section>
+
+    <section id="view-settings" class="view" hidden>
+      <label class="field">
+        <span>Waiting period before a looser limit applies</span>
+        <select id="cooldown-hours"></select>
+      </label>
+      <p class="hint">At least 24 hours. Shortening this setting only affects new requests.</p>
+      <p class="hint">On iPhone, Apple doesn't let apps look inside the YouTube, Instagram or X apps. To make ShutOut work there, delete those apps and use the sites in Safari, or put a Screen Time limit on the apps.</p>
+    </section>
+  </main>
+
+  <template id="shield-card">
+    <article class="card">
+      <div class="card-head">
+        <div>
+          <div class="platform"></div>
+          <h2></h2>
+          <div class="subtitle"></div>
+        </div>
+        <span class="badge"></span>
+      </div>
+      <div class="usage"></div>
+      <label class="field">
+        <span>Daily limit</span>
+        <select class="limit"></select>
+      </label>
+      <div class="pending confirm" hidden>
+        <span class="confirm-text"></span>
+        <div class="row">
+          <button type="button" class="cancel yes">Start the wait</button>
+          <button type="button" class="cancel no">Never mind</button>
+        </div>
+      </div>
+      <div class="pending waiting" hidden>
+        <span class="pending-text"></span>
+        <button type="button" class="cancel">Keep current limit</button>
+      </div>
+      <div class="allowed"></div>
+    </article>
+  </template>
+
+  <script src="engine.js"></script>
+  <script src="targets.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

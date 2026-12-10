@@ -1,0 +1,4 @@
+build/
+.team-id
+ShutOut.xcodeproj/xcuserdata/
+ShutOut.xcodeproj/project.xcworkspace/xcuserdata/
